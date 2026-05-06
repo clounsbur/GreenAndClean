@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Review Booking Request | Green & Clean</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Primary navigation">
+            <a class="logo" href="index.html" aria-label="Green and Clean home">
+                <span class="logo-mark">GC</span>
+                <span>Green &amp; Clean</span>
+            </a>
+            <div class="nav-links">
+                <a class="button button-small" href="index.html#book">New request</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section review-section">
+            <div class="section-heading">
+                <p class="eyebrow">Parent/guardian review</p>
+                <h1>Review booking request</h1>
+                <p>Confirm, deny, or suggest a new time. The customer will receive your response by text.</p>
+            </div>
+
+            <article class="review-card" id="requestDetails" aria-live="polite">
+                <p class="form-status">Loading request details...</p>
+            </article>
+
+            <form class="booking-form review-form" id="reviewForm" hidden>
+                <label>
+                    Decision
+                    <select id="reviewAction" name="reviewAction" required>
+                        <option value="confirm">Confirm the request</option>
+                        <option value="deny">Deny the request</option>
+                        <option value="suggest">Suggest a different time</option>
+                    </select>
+                </label>
+                <label id="suggestedTimeLabel" hidden>
+                    Suggested appointment time
+                    <input type="text" id="suggestedTime" name="suggestedTime" placeholder="Saturday, May 16 at 2:00 PM">
+                </label>
+                <label>
+                    Message to customer
+                    <textarea id="responseMessage" name="responseMessage" rows="4" placeholder="Optional for confirmations. Required for denials or suggested changes."></textarea>
+                </label>
+                <button class="button" type="submit">Send customer text</button>
+                <p class="form-status" id="reviewStatus" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/review.js"></script>
+</body>
+
+</html>

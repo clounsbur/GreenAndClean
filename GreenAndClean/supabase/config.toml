@@ -1,0 +1,7 @@
+project_id = "green-and-clean"
+
+[functions.booking-request]
+verify_jwt = false
+
+[functions.review-request]
+verify_jwt = false
