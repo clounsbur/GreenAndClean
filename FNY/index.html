@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <title>Green & Clean Yard Care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <script type="text/javascript" src=js\script.js></script>
+    <header class="site-header">
+        <nav class="nav" aria-label="Primary navigation">
+            <a class="logo" href="#top" aria-label="Green and Clean home">
+                <span class="logo-mark">GC</span>
+                <span>Green &amp; Clean</span>
+            </a>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#availability">Availability</a>
+                <a href="#pricing">Pricing</a>
+                <a class="button button-small" href="#book">Book now</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero section">
+            <div class="hero-copy">
+                <p class="eyebrow">Neighborhood lawn mowing &amp; snow removal</p>
+                <h1>Reliable yard help from a hardworking local student.</h1>
+                <p class="hero-text">Book lawn mowing, leaf cleanup, shoveling, and sidewalk snow clearing without creating an account or paying online. Submit a request and we will confirm the job by text or email.</p>
+                <div class="hero-actions">
+                    <a class="button" href="#book">Request a job</a>
+                    <a class="button button-secondary" href="#pricing">View pricing</a>
+                </div>
+            </div>
+            <aside class="hero-card" aria-label="Quick business details">
+                <h2>Fast details</h2>
+                <ul>
+                    <li><strong>Service area:</strong> Your neighborhood + nearby streets</li>
+                    <li><strong>Best for:</strong> Small to medium residential jobs</li>
+                    <li><strong>Payment:</strong> Cash, Venmo, or Cash App after service</li>
+                    <li><strong>Booking:</strong> Parent/guardian reviewed requests</li>
+                </ul>
+            </aside>
+        </section>
+
+        <section class="section" id="services">
+            <div class="section-heading">
+                <p class="eyebrow">What customers can book</p>
+                <h2>Seasonal services</h2>
+                <p>Keep this list simple now and update it as the business grows.</p>
+            </div>
+            <div class="card-grid">
+                <article class="card">
+                    <span class="icon" aria-hidden="true">🌱</span>
+                    <h3>Lawn mowing</h3>
+                    <p>Standard mowing for small and medium yards, including quick edge cleanup when needed.</p>
+                </article>
+                <article class="card">
+                    <span class="icon" aria-hidden="true">🍂</span>
+                    <h3>Leaf pickup</h3>
+                    <p>Raking and bagging leaves, plus light seasonal yard cleanup before winter.</p>
+                </article>
+                <article class="card">
+                    <span class="icon" aria-hidden="true">❄️</span>
+                    <h3>Snow removal</h3>
+                    <p>Driveways, sidewalks, steps, and walkways cleared after snowfall.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section split" id="availability">
+            <div>
+                <p class="eyebrow">Availability</p>
+                <h2>Choose a window that works</h2>
+                <p>These are example windows for a student schedule. Customers can request a preferred time, and you can confirm based on school, weather, and daylight.</p>
+            </div>
+            <div class="availability-card">
+                <div class="schedule-row">
+                    <span>Weekdays</span>
+                    <strong>4:00 PM – 7:00 PM</strong>
+                </div>
+                <div class="schedule-row">
+                    <span>Saturday</span>
+                    <strong>9:00 AM – 5:00 PM</strong>
+                </div>
+                <div class="schedule-row">
+                    <span>Sunday</span>
+                    <strong>12:00 PM – 4:00 PM</strong>
+                </div>
+                <p class="note">Snow requests may open earlier after overnight snowfall.</p>
+            </div>
+        </section>
+
+        <section class="section" id="pricing">
+            <div class="section-heading">
+                <p class="eyebrow">Simple starting prices</p>
+                <h2>Pricing customers can understand</h2>
+                <p>Final quotes can be confirmed after reviewing yard size, snow depth, or special instructions.</p>
+            </div>
+            <div class="price-grid">
+                <article class="price-card">
+                    <h3>Lawn mowing</h3>
+                    <p class="price">From $25</p>
+                    <p>Small residential lawn with basic cleanup.</p>
+                </article>
+                <article class="price-card featured">
+                    <h3>Snow removal</h3>
+                    <p class="price">From $20</p>
+                    <p>Sidewalks, steps, and small driveway areas.</p>
+                </article>
+                <article class="price-card">
+                    <h3>Leaf cleanup</h3>
+                    <p class="price">From $30</p>
+                    <p>Raking, bagging, and curb-ready leaf piles.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section booking-section" id="book">
+            <div class="booking-copy">
+                <p class="eyebrow">Book a job</p>
+                <h2>Send a request</h2>
+                <p>Fill out the form and it will prepare an email request. Replace the email address, Venmo, and Cash App usernames in the code when you are ready to go live.</p>
+                <div class="payment-links" aria-label="Payment links">
+                    <a class="payment-link" href="https://venmo.com/your-venmo-name" target="_blank" rel="noreferrer">Venmo</a>
+                    <a class="payment-link" href="https://cash.app/$YourCashTag" target="_blank" rel="noreferrer">Cash App</a>
+                </div>
+            </div>
+
+            <form class="booking-form" id="bookingForm">
+                <label>
+                    Customer name
+                    <input type="text" id="customerName" name="customerName" placeholder="Jane Smith" required>
+                </label>
+                <label>
+                    Contact email
+                    <input type="email" id="customerEmail" name="customerEmail" placeholder="jane@example.com" required>
+                </label>
+                <label>
+                    Phone number
+                    <input type="tel" id="customerPhone" name="customerPhone" placeholder="(555) 123-4567" required>
+                </label>
+                <label>
+                    Service address
+                    <input type="text" id="serviceAddress" name="serviceAddress" placeholder="123 Maple Street" required>
+                </label>
+                <div class="form-row">
+                    <label>
+                        Service
+                        <select id="serviceType" name="serviceType" required>
+                            <option value="">Select one</option>
+                            <option>Lawn mowing</option>
+                            <option>Leaf cleanup</option>
+                            <option>Snow removal</option>
+                            <option>Other yard help</option>
+                        </select>
+                    </label>
+                    <label>
+                        Preferred date
+                        <input type="date" id="preferredDate" name="preferredDate" required>
+                    </label>
+                </div>
+                <label>
+                    Notes
+                    <textarea id="jobNotes" name="jobNotes" rows="4" placeholder="Gate code, yard size, snow depth, pets, or anything else helpful"></textarea>
+                </label>
+                <button class="button" type="submit">Prepare request email</button>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Green &amp; Clean Yard Care. Replace this name with your child's business name.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
+</html>
