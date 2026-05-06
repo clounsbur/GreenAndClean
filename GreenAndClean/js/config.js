@@ -1,4 +1,4 @@
 window.GreenCleanConfig = {
-  bookingEndpoint: 'https://YOUR_PROJECT_REF.supabase.co/functions/v1/booking-request',
-  reviewEndpoint: 'https://YOUR_PROJECT_REF.supabase.co/functions/v1/review-request',
+  bookingEndpoint: 'https://dvngcjngxgkzlpoglbyq.supabase.co/functions/v1/booking-request',
+  reviewEndpoint: 'https://dvngcjngxgkzlpoglbyq.supabase.co/functions/v1/review-request',
 };
